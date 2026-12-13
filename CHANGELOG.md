@@ -2,6 +2,8 @@
 
 ### Changed
 
+- **Docker image now runs on Node.js 26 (`node:26-alpine`); Node.js 22 is the minimum.** Node.js 20 reached end of life on 2026-04-30. This releases the Node 26 base image bump merged in #70.
+
 - `tools/list` now returns every tool (27 domain tools plus `blumira_status`) on
   a fresh session. Previously only the navigation tools were listed until
   `blumira_navigate` was called, and Conduit refuses to list or proxy
