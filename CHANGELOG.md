@@ -13,6 +13,7 @@
   (WYREAI-757). Domain tools are routed by name with no navigation state.
 - `blumira_status` now reports the tool surface by domain instead of the
   current navigation domain.
+- Release images are now signed with cosign keyless signing (Sigstore, GitHub OIDC), by digest. The release workflow pin moves to `WYRE-AI/reusable-workflows@4c8ca03`, and the caller grants `actions: read` where it was missing. See "Verifying the image" in the README.
 
 ### Removed
 
